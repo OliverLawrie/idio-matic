@@ -1,2 +1,3 @@
-# idiomatic
-new york times pls buy my idea
+# The Idiom-atic
+
+Open index.html to play. Edit puzzle.js for each new day and change its number.
